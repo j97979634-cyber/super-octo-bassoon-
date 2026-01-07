@@ -1,0 +1,9 @@
+json
+{ 
+  "service": {
+    "Nail Polish": 15,
+    "Manicure": 25,
+    "Pedicure": 30,
+    "Gel Removal": 10
+    }
+  {
